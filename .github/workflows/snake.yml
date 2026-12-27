@@ -15,12 +15,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?color_snake=#7b3ff2&color_dots=#ebedf0,#e2d4ff,#b794ff,#7b3ff2,#4a2199
             dist/github-snake-dark.svg?color_snake=#c9adff&color_dots=#161b22,#351570,#5a2bbf,#8f5bff,#d9c6ff
+
+      - name: Draw the stats cards
+        run: python3 scripts/cards.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

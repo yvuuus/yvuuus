@@ -59,8 +59,8 @@ Orchestration layer of the Butterfly platform.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=yvuuus&show_icons=true&bg_color=0b0614&title_color=cbb8ff&text_color=e9e2ff&icon_color=8f6bff&hide_border=true" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yvuuus&layout=compact&bg_color=0b0614&title_color=cbb8ff&text_color=e9e2ff&icon_color=8f6bff&hide_border=true" alt="Top languages">
+<img width="410" src="https://raw.githubusercontent.com/yvuuus/yvuuus/output/stats.svg" alt="GitHub stats">
+<img width="410" src="https://raw.githubusercontent.com/yvuuus/yvuuus/output/languages.svg" alt="Top languages">
 
 <img src="https://streak-stats.demolab.com/?user=yvuuus&hide_border=true&background=0b0614&ring=8f6bff&fire=cbb8ff&currStreakLabel=cbb8ff&currStreakNum=f7f3ff&sideNums=f7f3ff&sideLabels=cbb8ff&dates=9a86cf&stroke=2a1850" alt="GitHub streak">
 
