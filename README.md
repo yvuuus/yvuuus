@@ -21,15 +21,15 @@
 
 I build things at the intersection of **machine learning**, **multi-agent AI systems**, and **real-world apps**, from detecting fires in images to routing enterprise workflows through LLM agents.
 
-- 🤖 **AI & Multi-Agent Systems**: LLM-powered agent pipelines with FastAPI, LangChain and RAG (pgvector)
-- 👁️ **Computer Vision**: training and fine-tuning detection/classification models (YOLOv5, EfficientNet, SqueezeNet)
-- 📱 **Mobile & Web**: cross-platform apps with Flutter/Dart and full-stack PHP
-- 📐 **Software Engineering**: SRS documents, backlogs, comparative studies and DB schemas *before* writing code
-- 🎮 **Game Dev**: C# team project building a Casbah escape game
+-  **AI & Multi-Agent Systems**: LLM-powered agent pipelines with FastAPI, LangChain and RAG (pgvector)
+-  **Computer Vision**: training and fine-tuning detection/classification models (YOLOv5, EfficientNet, SqueezeNet)
+-  **Mobile & Web**: cross-platform apps with Flutter/Dart and full-stack PHP
+-  **Software Engineering**: SRS documents, backlogs, comparative studies and DB schemas *before* writing code
+-  **Game Dev**: C# team project building a Casbah escape game
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -46,13 +46,13 @@ I build things at the intersection of **machine learning**, **multi-agent AI sys
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🦋 [Butterfly Agents](https://github.com/team-rocket-ncs/butterfly-agents)
+###  [Butterfly Agents](https://github.com/team-rocket-ncs/butterfly-agents)
 `Python` `FastAPI` `LangChain` `pgvector`
 
 A FastAPI service running enterprise workflows through specialized AI agents. Department requests (**HR, Finance, Operations**) pass through a **3-stage pipeline**: *Analyst → Auditor → Closer*.
@@ -65,7 +65,7 @@ A FastAPI service running enterprise workflows through specialized AI agents. De
 </td>
 <td width="50%" valign="top">
 
-### 🔥 [Fire Detect & Classify](https://github.com/yvuuus/firedetectclassifyapp)
+###  [Fire Detect & Classify](https://github.com/yvuuus/firedetectclassifyapp)
 `Python` `PyTorch` `YOLOv5`
 
 Computer vision app combining **YOLOv5 detection** with fine-tuned **EfficientNet-B0** and **SqueezeNet** classifiers to detect and classify fire in images.
@@ -75,7 +75,7 @@ Computer vision app combining **YOLOv5 detection** with fine-tuned **EfficientNe
 <tr>
 <td width="50%" valign="top">
 
-### 🚌 [Hafilaty](https://github.com/yvuuus/Hafilaty)
+###  [Hafilaty](https://github.com/yvuuus/Hafilaty)
 `PHP` `SQL` `Software Engineering`
 
 A bus transport platform built like a real team project: **SRS (v1 → v2)**, product backlog, comparative study, database schema and iterated UI designs across **38+ commits**.
@@ -83,17 +83,17 @@ A bus transport platform built like a real team project: **SRS (v1 → v2)**, pr
 </td>
 <td width="50%" valign="top">
 
-### 📍 [Bus Tracking App](https://github.com/yvuuus/bus_tracking_app)
+###  [Bus Tracking App](https://github.com/yvuuus/bus_tracking_app)
 `Dart` `Flutter`
 
 Cross-platform mobile app for bus tracking.
 
-### 🎮 [Projet-CJRV](https://github.com/yvuuus/Projet-CJRV)
+###  [Projet-CJRV](https://github.com/yvuuus/Projet-CJRV)
 `C#`
 
 A Casbah-themed escape game built with a team.
 
-### 🧩 [Butterfly Orchestration](https://github.com/team-rocket-ncs/butterfly-orchestration)
+###  [Butterfly Orchestration](https://github.com/team-rocket-ncs/butterfly-orchestration)
 `TypeScript`
 
 Orchestration layer of the Butterfly platform.
@@ -104,7 +104,7 @@ Orchestration layer of the Butterfly platform.
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -117,7 +117,7 @@ Orchestration layer of the Butterfly platform.
 
 ---
 
-## 🐍 Contribution Snake
+##  Contribution Snake
 
 <div align="center">
 
@@ -131,17 +131,17 @@ Orchestration layer of the Butterfly platform.
 
 ---
 
-## 🎯 Currently
+##  Currently
 
-- 🔭 Building multi-agent AI workflows
-- 🌱 Going deeper into LLM agents, RAG, and production-grade ML
-- 🎓 Studying at **USTHB**
+- Building multi-agent AI workflows
+- Going deeper into LLM agents, RAG, and production-grade ML
+- Studying at **USTHB**
 
 ---
 
 <div align="center">
 
-**⭐ If something here caught your eye, check out the repos and let's connect!**
+** If something here caught your eye, check out the repos and let's connect!**
 
 [![GitHub](https://img.shields.io/badge/GitHub-yvuuus-181717?style=for-the-badge&logo=github)](https://github.com/yvuuus)
 
