@@ -12,7 +12,7 @@
 
 ## About me
 
-I build things at the intersection of **machine learning**, **multi-agent AI systems**, and **real-world apps**, from detecting fires in images to routing enterprise workflows through LLM agents.
+I build things at the intersection of **machine learning**, **multi-agent AI systems**, and **real-world apps**, working with llms.
 
 - **AI & Multi-Agent Systems**: LLM-powered agent pipelines with FastAPI, LangChain and RAG (pgvector)
 - **Computer Vision**: training and fine-tuning detection/classification models (YOLOv5, EfficientNet, SqueezeNet)
